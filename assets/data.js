@@ -12,7 +12,7 @@ window.PROJECTS = [
   {
     slug: 'martian-ar', title: 'Martian AR', featured: true, cats: ['ar'],
     meta: 'AR · iPhone · Team of 6', stack: 'RealityKit · Reality Composer Pro · ARKit', badge: 'On the App Store',
-    tile: 'martian-ar/01.webp', icon: 'martian-ar', imgs: 2, alts: ['The robot and colour sensor scene in Reality Composer Pro', 'Martian AR at the Academy showcase'],
+    tile: 'martian-ar/01.webp', icon: 'martian-ar', imgs: 5, alts: ['Martian title screen: What if you could give a robot vision?', 'Help Martin the robot assemble the colour sensor', 'See the world through the robot’s view', 'Find the missing components around you', 'Martian AR at the Academy showcase'],
     short: 'A robot crash-lands on Mars. Find its parts, then see the world through its colour sensor.',
     text: 'A robot crash-lands on Mars. Find its scattered parts, then see the world through its broken colour sensor while it explains how that sensor turns light into an RGB reading. I made the Reality Composer Pro content, the surface detection and AR anchors, and the RealityKit ECS architecture, where part hunting, colour sampling and the explainer each run as their own system.',
     link: 'https://apps.apple.com/id/app/martian-ar/id6802488875', linkLabel: 'View on the App Store'
@@ -76,7 +76,7 @@ window.PROJECTS = [
   {
     slug: 'snippets', title: 'SnipPets', cats: ['mobile'], icon: 'snippets',
     meta: 'iOS · Solo', stack: 'Swift · SwiftUI',
-    imgs: 0,
+    imgs: 4, alts: ['Home, Style and Memories screens', 'Home: feed and pet your cat', 'Style: choose your pet and its aura colour', 'Memories: save a photo of your real pet'],
     short: 'A cozy pixel-art virtual pet for iPhone.',
     text: 'A cozy pixel-art virtual pet app for iPhone: feed it, pet it, and save a photo of your real pet. I built it solo in SwiftUI, with a hunger state machine, sprite animation and sound effects.',
     link: 'https://github.com/Brand750/SnipPets', linkLabel: 'View on GitHub', git: true

@@ -74,7 +74,7 @@ section.block{padding:6rem 0 4.5rem}
 .tile.first{border-color:var(--accent)}
 .tile .media{position:relative;flex:1;min-height:0;border-radius:.875rem;overflow:hidden;background:var(--raised)}
 .tile .media img{width:100%;height:100%;object-fit:cover}
-.tile .cover{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 90% at 80% 0%,rgba(185,198,214,.18),transparent 60%),linear-gradient(160deg,#2A3850,#1C2432);font-family:var(--display);font-size:clamp(1.5rem,2.6vw,2.5rem);color:rgba(218,225,232,.32);letter-spacing:-.02em;text-align:center;padding:1rem;line-height:1}
+.tile .cover{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;background:radial-gradient(120% 90% at 80% 0%,rgba(185,198,214,.18),transparent 60%),linear-gradient(160deg,#2A3850,#1C2432);font-family:var(--display);font-size:clamp(1.5rem,2.6vw,2.5rem);color:rgba(218,225,232,.32);letter-spacing:-.02em;text-align:center;padding:3.25rem 1rem 1.25rem;line-height:1}
 .tile .badge{position:absolute;left:.75rem;top:.75rem;padding:.35rem .75rem;border-radius:999px;background:rgba(20,26,37,.78);font-size:.8125rem;color:var(--text)}
 .tile .cap{display:flex;flex-direction:column;gap:.25rem;padding:.75rem .875rem .5rem}
 .tile .cat{font-size:.875rem;color:var(--accent)}
