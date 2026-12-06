@@ -28,9 +28,9 @@ window.PROJECTS = [
   {
     slug: 'department-of-truth', title: 'Department of Truth', featured: true, cats: ['games'],
     meta: 'Game jam · Godot · Team of 6', stack: 'Godot 4 · GDScript', badge: '#11 of 42 · Game jam',
-    imgs: 0,
+    tile: 'department-of-truth/01.webp', imgs: 3, alts: ['Department of Truth title screen', 'Redacting an extra eye on a document', 'The clipboard rule board next to a document'],
     short: 'Paperwork horror made in one week: check, redact and file documents.',
-    text: 'A paperwork horror game built in one week: check, redact and file documents that aren’t quite right. I built the clipboard rule boards, the filing log and the Slips scene, and shipped the build to TestFlight. It placed 11th of 42 in the Very Disco Game Jam 2026.',
+    text: 'A paperwork horror game built in one week. You work nights as an archivist: check each document against the rules, black out what shouldn’t be there, and file it in one of three drawers. I built the clipboard rule boards, the filing log and the Slips scene, and shipped the build to TestFlight. It placed 11th of 42 in the Very Disco Game Jam 2026.',
     link: 'https://github.com/NathanaelWilson/archivist', linkLabel: 'View on GitHub', git: true
   },
   {
